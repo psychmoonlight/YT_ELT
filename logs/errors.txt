@@ -1,0 +1,2 @@
+[2026-06-21 12:51:06] [DIRECTORY_CHECK] Schema directory not found: /Workspace/YT_ELT/ddl_model/schemas
+[2026-06-21 12:51:06] [SCHEMA_PROCESSING] Failed during schema processing | Exception: Schema directory not found: /Workspace/YT_ELT/ddl_model/schemas
